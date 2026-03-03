@@ -6,15 +6,15 @@ const AmourFreights = () => {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const [formData, setFormData] = useState({
-    name: '',
-    company: '',
-    email: '',
-    phone: '',
-    origin: '',
-    destination: '',
-    cargoType: '',
-    weight: '',
-    message: ''
+    Name: '',
+    Company: '',
+    Email: '',
+    Phone: '',
+    Origin: '',
+    Destination: '',
+    CargoType: '',
+    Weight: '',
+    Message: ''
   });
   const [formSubmitted, setFormSubmitted] = useState(false);
 
